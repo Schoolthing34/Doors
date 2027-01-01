@@ -93,7 +93,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
             ""id"": ""3d510cf9-c980-477e-88b4-90ab7adb25a9"",
             ""actions"": [
                 {
-                    ""name"": ""E"",
+                    ""name"": ""InteractionButton"",
                     ""type"": ""Button"",
                     ""id"": ""3febd531-de65-447e-9fee-75ec66a3b904"",
                     ""expectedControlType"": """",
@@ -118,42 +118,6 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true
-                },
-                {
-                    ""name"": ""Foward"",
-                    ""type"": ""Button"",
-                    ""id"": ""45d6c935-b195-466f-8f1d-0f158acfe525"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""Backward"",
-                    ""type"": ""Button"",
-                    ""id"": ""7b0ef1e6-017f-4679-8f7e-b6e21bb47a69"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""Left"",
-                    ""type"": ""Button"",
-                    ""id"": ""58dbbbcc-dce9-4338-bd85-aca0bff13d04"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""Right"",
-                    ""type"": ""Button"",
-                    ""id"": ""ac44b412-4402-4dd3-9421-b235c6314325"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
                 },
                 {
                     ""name"": ""Foward1"",
@@ -182,7 +146,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""E"",
+                    ""action"": ""InteractionButton"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -205,50 +169,6 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""groups"": """",
                     ""action"": ""MouseY"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""34eed362-4f17-4ede-b466-8f95a37d4787"",
-                    ""path"": ""<Keyboard>/w"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Foward"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""c2268889-3e8c-4808-b087-159c9ed40812"",
-                    ""path"": ""<Keyboard>/s"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Backward"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""bcb00475-92c0-470d-ac6a-a86baf66d94e"",
-                    ""path"": ""<Keyboard>/a"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Left"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""6bee3b36-e79b-4fef-9501-0db21c573205"",
-                    ""path"": ""<Keyboard>/d"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Right"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -347,13 +267,9 @@ public partial class @Player: IInputActionCollection2, IDisposable
 }");
         // Interafction
         m_Interafction = asset.FindActionMap("Interafction", throwIfNotFound: true);
-        m_Interafction_E = m_Interafction.FindAction("E", throwIfNotFound: true);
+        m_Interafction_InteractionButton = m_Interafction.FindAction("InteractionButton", throwIfNotFound: true);
         m_Interafction_MouseX = m_Interafction.FindAction("MouseX", throwIfNotFound: true);
         m_Interafction_MouseY = m_Interafction.FindAction("MouseY", throwIfNotFound: true);
-        m_Interafction_Foward = m_Interafction.FindAction("Foward", throwIfNotFound: true);
-        m_Interafction_Backward = m_Interafction.FindAction("Backward", throwIfNotFound: true);
-        m_Interafction_Left = m_Interafction.FindAction("Left", throwIfNotFound: true);
-        m_Interafction_Right = m_Interafction.FindAction("Right", throwIfNotFound: true);
         m_Interafction_Foward1 = m_Interafction.FindAction("Foward1", throwIfNotFound: true);
         m_Interafction_Backward1 = m_Interafction.FindAction("Backward1", throwIfNotFound: true);
     }
@@ -436,13 +352,9 @@ public partial class @Player: IInputActionCollection2, IDisposable
     // Interafction
     private readonly InputActionMap m_Interafction;
     private List<IInterafctionActions> m_InterafctionActionsCallbackInterfaces = new List<IInterafctionActions>();
-    private readonly InputAction m_Interafction_E;
+    private readonly InputAction m_Interafction_InteractionButton;
     private readonly InputAction m_Interafction_MouseX;
     private readonly InputAction m_Interafction_MouseY;
-    private readonly InputAction m_Interafction_Foward;
-    private readonly InputAction m_Interafction_Backward;
-    private readonly InputAction m_Interafction_Left;
-    private readonly InputAction m_Interafction_Right;
     private readonly InputAction m_Interafction_Foward1;
     private readonly InputAction m_Interafction_Backward1;
     /// <summary>
@@ -457,9 +369,9 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// </summary>
         public InterafctionActions(@Player wrapper) { m_Wrapper = wrapper; }
         /// <summary>
-        /// Provides access to the underlying input action "Interafction/E".
+        /// Provides access to the underlying input action "Interafction/InteractionButton".
         /// </summary>
-        public InputAction @E => m_Wrapper.m_Interafction_E;
+        public InputAction @InteractionButton => m_Wrapper.m_Interafction_InteractionButton;
         /// <summary>
         /// Provides access to the underlying input action "Interafction/MouseX".
         /// </summary>
@@ -468,22 +380,6 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Interafction/MouseY".
         /// </summary>
         public InputAction @MouseY => m_Wrapper.m_Interafction_MouseY;
-        /// <summary>
-        /// Provides access to the underlying input action "Interafction/Foward".
-        /// </summary>
-        public InputAction @Foward => m_Wrapper.m_Interafction_Foward;
-        /// <summary>
-        /// Provides access to the underlying input action "Interafction/Backward".
-        /// </summary>
-        public InputAction @Backward => m_Wrapper.m_Interafction_Backward;
-        /// <summary>
-        /// Provides access to the underlying input action "Interafction/Left".
-        /// </summary>
-        public InputAction @Left => m_Wrapper.m_Interafction_Left;
-        /// <summary>
-        /// Provides access to the underlying input action "Interafction/Right".
-        /// </summary>
-        public InputAction @Right => m_Wrapper.m_Interafction_Right;
         /// <summary>
         /// Provides access to the underlying input action "Interafction/Foward1".
         /// </summary>
@@ -518,27 +414,15 @@ public partial class @Player: IInputActionCollection2, IDisposable
         {
             if (instance == null || m_Wrapper.m_InterafctionActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_InterafctionActionsCallbackInterfaces.Add(instance);
-            @E.started += instance.OnE;
-            @E.performed += instance.OnE;
-            @E.canceled += instance.OnE;
+            @InteractionButton.started += instance.OnInteractionButton;
+            @InteractionButton.performed += instance.OnInteractionButton;
+            @InteractionButton.canceled += instance.OnInteractionButton;
             @MouseX.started += instance.OnMouseX;
             @MouseX.performed += instance.OnMouseX;
             @MouseX.canceled += instance.OnMouseX;
             @MouseY.started += instance.OnMouseY;
             @MouseY.performed += instance.OnMouseY;
             @MouseY.canceled += instance.OnMouseY;
-            @Foward.started += instance.OnFoward;
-            @Foward.performed += instance.OnFoward;
-            @Foward.canceled += instance.OnFoward;
-            @Backward.started += instance.OnBackward;
-            @Backward.performed += instance.OnBackward;
-            @Backward.canceled += instance.OnBackward;
-            @Left.started += instance.OnLeft;
-            @Left.performed += instance.OnLeft;
-            @Left.canceled += instance.OnLeft;
-            @Right.started += instance.OnRight;
-            @Right.performed += instance.OnRight;
-            @Right.canceled += instance.OnRight;
             @Foward1.started += instance.OnFoward1;
             @Foward1.performed += instance.OnFoward1;
             @Foward1.canceled += instance.OnFoward1;
@@ -556,27 +440,15 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// <seealso cref="InterafctionActions" />
         private void UnregisterCallbacks(IInterafctionActions instance)
         {
-            @E.started -= instance.OnE;
-            @E.performed -= instance.OnE;
-            @E.canceled -= instance.OnE;
+            @InteractionButton.started -= instance.OnInteractionButton;
+            @InteractionButton.performed -= instance.OnInteractionButton;
+            @InteractionButton.canceled -= instance.OnInteractionButton;
             @MouseX.started -= instance.OnMouseX;
             @MouseX.performed -= instance.OnMouseX;
             @MouseX.canceled -= instance.OnMouseX;
             @MouseY.started -= instance.OnMouseY;
             @MouseY.performed -= instance.OnMouseY;
             @MouseY.canceled -= instance.OnMouseY;
-            @Foward.started -= instance.OnFoward;
-            @Foward.performed -= instance.OnFoward;
-            @Foward.canceled -= instance.OnFoward;
-            @Backward.started -= instance.OnBackward;
-            @Backward.performed -= instance.OnBackward;
-            @Backward.canceled -= instance.OnBackward;
-            @Left.started -= instance.OnLeft;
-            @Left.performed -= instance.OnLeft;
-            @Left.canceled -= instance.OnLeft;
-            @Right.started -= instance.OnRight;
-            @Right.performed -= instance.OnRight;
-            @Right.canceled -= instance.OnRight;
             @Foward1.started -= instance.OnFoward1;
             @Foward1.performed -= instance.OnFoward1;
             @Foward1.canceled -= instance.OnFoward1;
@@ -624,12 +496,12 @@ public partial class @Player: IInputActionCollection2, IDisposable
     public interface IInterafctionActions
     {
         /// <summary>
-        /// Method invoked when associated input action "E" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "InteractionButton" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnE(InputAction.CallbackContext context);
+        void OnInteractionButton(InputAction.CallbackContext context);
         /// <summary>
         /// Method invoked when associated input action "MouseX" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
@@ -644,34 +516,6 @@ public partial class @Player: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnMouseY(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "Foward" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnFoward(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "Backward" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnBackward(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "Left" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLeft(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "Right" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnRight(InputAction.CallbackContext context);
         /// <summary>
         /// Method invoked when associated input action "Foward1" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>

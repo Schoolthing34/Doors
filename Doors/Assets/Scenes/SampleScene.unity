@@ -269,6 +269,7 @@ GameObject:
   - component: {fileID: 340924455}
   - component: {fileID: 340924454}
   - component: {fileID: 340924453}
+  - component: {fileID: 340924457}
   m_Layer: 0
   m_Name: Head
   m_TagString: Untagged
@@ -387,6 +388,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 340924451}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &340924457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 340924451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 540195477333fa142ae14952fef99ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &353221657
 GameObject:
   m_ObjectHideFlags: 0
@@ -638,6 +651,7 @@ GameObject:
   - component: {fileID: 547253844}
   - component: {fileID: 547253843}
   - component: {fileID: 547253842}
+  - component: {fileID: 547253846}
   m_Layer: 0
   m_Name: door (2)
   m_TagString: Untagged
@@ -733,12 +747,24 @@ Transform:
   m_GameObject: {fileID: 547253841}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.53, y: 0.35, z: 0.5}
+  m_LocalPosition: {x: -6.77, y: 0.35, z: 0.5}
   m_LocalScale: {x: 1, y: 2.1368053, z: 0.3377}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &547253846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 547253841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf51fa41780490e449c72e9acf7f7125, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorINTERACTABLE
 --- !u!1 &607862869
 GameObject:
   m_ObjectHideFlags: 0
@@ -990,6 +1016,7 @@ GameObject:
   - component: {fileID: 1251830895}
   - component: {fileID: 1251830894}
   - component: {fileID: 1251830893}
+  - component: {fileID: 1251830897}
   m_Layer: 0
   m_Name: door
   m_TagString: Untagged
@@ -1085,12 +1112,24 @@ Transform:
   m_GameObject: {fileID: 1251830892}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.5, y: 0.35, z: 0.5}
+  m_LocalPosition: {x: 3.46, y: 0.35, z: 0.5}
   m_LocalScale: {x: 1, y: 2.1368053, z: 0.3377}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1251830897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251830892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf51fa41780490e449c72e9acf7f7125, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorINTERACTABLE
 --- !u!1 &1523358712
 GameObject:
   m_ObjectHideFlags: 0
@@ -1103,6 +1142,7 @@ GameObject:
   - component: {fileID: 1523358715}
   - component: {fileID: 1523358714}
   - component: {fileID: 1523358713}
+  - component: {fileID: 1523358717}
   m_Layer: 0
   m_Name: door (1)
   m_TagString: Untagged
@@ -1198,12 +1238,24 @@ Transform:
   m_GameObject: {fileID: 1523358712}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.54, y: 0.35, z: 0.5}
+  m_LocalPosition: {x: -1.03, y: 0.35, z: 0.5}
   m_LocalScale: {x: 1, y: 2.1368053, z: 0.3377}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1523358717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1523358712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 540195477333fa142ae14952fef99ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interaction
 --- !u!1 &1643739579
 GameObject:
   m_ObjectHideFlags: 0
@@ -1249,9 +1301,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Doors:
-  - {fileID: 1251830892}
-  - {fileID: 1523358712}
-  - {fileID: 547253841}
+  - {fileID: 1251830897}
+  - {fileID: 1523358717}
+  - {fileID: 547253846}
   PlayerControls: {fileID: -944628639613478452, guid: 694fc179ece416445bc39905fc019021, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

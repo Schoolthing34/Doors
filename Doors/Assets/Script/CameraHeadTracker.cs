@@ -48,8 +48,8 @@ public class CameraHeadTracker : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(Vector2.Distance(MouseInputX.ReadValue<Vector2>(), screenCenter));
-        if (Vector2.Distance(MouseInputX.ReadValue<Vector2>(),screenCenter)>RotationStopper)
+        //Debug.Log(Vector2.Distance(MouseInputX.ReadValue<Vector2>(), screenCenter));
+        if ((Vector2.Distance(MouseInputX.ReadValue<Vector2>(),screenCenter)>RotationStopper)&&(!Cursor.visible))
         {
             float MouseX = (MouseInputX.ReadValue<Vector2>().x - screenCenter.x) * Time.deltaTime * XSens;
             float MouseY = (MouseInputX.ReadValue<Vector2>().y - screenCenter.y) * Time.deltaTime * YSens;

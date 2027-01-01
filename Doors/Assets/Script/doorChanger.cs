@@ -7,14 +7,14 @@ public class doorChanger : MonoBehaviour
 {
 
     [SerializeField]
-    private GameObject[] Doors;
+    private Interaction[] Doors;
     // Start is called before the first frame update
     int num = 0;
    public InputActionAsset PlayerControls;
     InputAction EButton;
     private void Awake()
     {
-        EButton = InputSystem.actions.FindAction("Interafction/E");
+        EButton = InputSystem.actions.FindAction("Interafction/InteractionButton");
        // dave = DoorActions.Interafction;
     }
 
@@ -30,7 +30,7 @@ public class doorChanger : MonoBehaviour
       
     }
     public void ThisDoorOpen(int DoorNum)
-    {
+    {/*
         num = num + 1;
         if (num >= Doors.Length)
         {
@@ -40,13 +40,13 @@ public class doorChanger : MonoBehaviour
         {
             if (num == i)
             {
-                Doors[i].gameObject.SetActive(false);
+               // Doors[i].gameObject.SetActive(false);
             }
             else
             {
-                Doors[i].SetActive(true);
+                Doors[i].OnInteract();
             }
-        }
+        }*/
     }
 
     // Update is called once per frame
@@ -54,7 +54,11 @@ public class doorChanger : MonoBehaviour
     {
         if(EButton.WasPressedThisFrame())
         { 
-            Debug.Log("E");
+
+            RaycastHit hit;
+
+
+            //Debug.Log("E");
             ThisDoorOpen(1);
          }
         

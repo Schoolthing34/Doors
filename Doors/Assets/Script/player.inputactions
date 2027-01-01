@@ -7,7 +7,7 @@
             "id": "3d510cf9-c980-477e-88b4-90ab7adb25a9",
             "actions": [
                 {
-                    "name": "E",
+                    "name": "InteractionButton",
                     "type": "Button",
                     "id": "3febd531-de65-447e-9fee-75ec66a3b904",
                     "expectedControlType": "",
@@ -32,42 +32,6 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
-                },
-                {
-                    "name": "Foward",
-                    "type": "Button",
-                    "id": "45d6c935-b195-466f-8f1d-0f158acfe525",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "Backward",
-                    "type": "Button",
-                    "id": "7b0ef1e6-017f-4679-8f7e-b6e21bb47a69",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "Left",
-                    "type": "Button",
-                    "id": "58dbbbcc-dce9-4338-bd85-aca0bff13d04",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "Right",
-                    "type": "Button",
-                    "id": "ac44b412-4402-4dd3-9421-b235c6314325",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
                 },
                 {
                     "name": "Foward1",
@@ -96,7 +60,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "E",
+                    "action": "InteractionButton",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -119,50 +83,6 @@
                     "processors": "",
                     "groups": "",
                     "action": "MouseY",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "34eed362-4f17-4ede-b466-8f95a37d4787",
-                    "path": "<Keyboard>/w",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Foward",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "c2268889-3e8c-4808-b087-159c9ed40812",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Backward",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "bcb00475-92c0-470d-ac6a-a86baf66d94e",
-                    "path": "<Keyboard>/a",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Left",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "6bee3b36-e79b-4fef-9501-0db21c573205",
-                    "path": "<Keyboard>/d",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Right",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
